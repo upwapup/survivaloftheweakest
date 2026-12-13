@@ -1,0 +1,407 @@
+[gd_scene format=3 uid="uid://8p7jqila8mn1"]
+
+[ext_resource type="Script" uid="uid://0nxf8o1wqc43" path="res://between.gd" id="1_euadl"]
+[ext_resource type="Script" uid="uid://bal54era8xvkt" path="res://speed_boost.gd" id="2_viwvc"]
+[ext_resource type="Texture2D" uid="uid://ckmggrncudal8" path="res://speed.png" id="3_73qqx"]
+[ext_resource type="Script" uid="uid://miu0fm5bvaji" path="res://heart_boost.gd" id="4_ylgui"]
+[ext_resource type="Script" uid="uid://brc7bkqm3yrco" path="res://bush_boost.gd" id="5_73qqx"]
+[ext_resource type="Texture2D" uid="uid://bgk34flmqcbvc" path="res://heartcard.png" id="5_kdihl"]
+[ext_resource type="Texture2D" uid="uid://bay1aydmq3whq" path="res://scav.png" id="7_dpa08"]
+[ext_resource type="AudioStream" uid="uid://d4abg7vb73sc4" path="res://Deltarune_Chapter_3_4_-_And_Now_For_Today_s_Sponsors_(mp3.pm).mp3" id="8_kdihl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dbw5h"]
+size = Vector2(262, 435)
+
+[sub_resource type="Animation" id="Animation_o6fnk"]
+resource_name = "Ending"
+length = 2.5000000000000004
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:theme_override_font_sizes/font_size")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.548485, 2.5),
+"transitions": PackedFloat32Array(1, 2.2191389, 1),
+"update": 0,
+"values": [1, 400, 1]
+}
+
+[sub_resource type="Animation" id="Animation_euadl"]
+resource_name = "FadeIN"
+length = 0.5
+
+[sub_resource type="Animation" id="Animation_eoxot"]
+resource_name = "FadeOUT"
+length = 0.5
+
+[sub_resource type="Animation" id="Animation_qdhxh"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(200, 100)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".:theme_override_font_sizes/font_size")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../Wave_Count:theme_override_font_sizes/font_size")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("../SpeedBoost:position")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("../HeartBoost:position")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("../BushBoost:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_mxtnu"]
+resource_name = "Upgradein"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../SpeedBoost:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.242, 3.24),
+"update": 0,
+"values": [Vector2(50, 0), Vector2(50, -620)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../BushBoost:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.242, 3.24),
+"update": 0,
+"values": [Vector2(-40, 0), Vector2(-40, -600)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../HeartBoost:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.242, 3.24),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 545)]
+}
+
+[sub_resource type="Animation" id="Animation_kurt1"]
+resource_name = "Upgradeout"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../SpeedBoost:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.5683939, 1),
+"update": 0,
+"values": [Vector2(50, -620), Vector2(50, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("../BushBoost:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.569, 1),
+"update": 0,
+"values": [Vector2(-40, -600), Vector2(-40, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("../HeartBoost:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(0.569, 1),
+"update": 0,
+"values": [Vector2(0, 545), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_kpl8e"]
+resource_name = "Wavecount"
+length = 2.5000000000000004
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("../Wave_Count:theme_override_font_sizes/font_size")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.518, 2.5),
+"transitions": PackedFloat32Array(1, 2.2191396, 1),
+"update": 0,
+"values": [1, 300, 1]
+}
+
+[sub_resource type="Animation" id="Animation_ye2uk"]
+resource_name = "weiner"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.63),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1053, -346), Vector2(1036, 382.99994)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_eoxot"]
+_data = {
+&"Ending": SubResource("Animation_o6fnk"),
+&"FadeIN": SubResource("Animation_euadl"),
+&"FadeOUT": SubResource("Animation_eoxot"),
+&"RESET": SubResource("Animation_qdhxh"),
+&"Upgradein": SubResource("Animation_mxtnu"),
+&"Upgradeout": SubResource("Animation_kurt1"),
+&"Wavecount": SubResource("Animation_kpl8e"),
+&"weiner": SubResource("Animation_ye2uk")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fh1wm"]
+size = Vector2(272.5, 435.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8iw7"]
+size = Vector2(260, 444)
+
+[node name="Between" type="Control" unique_id=1030772816]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_euadl")
+
+[node name="HeartBoost" type="Area2D" parent="." unique_id=1289280477]
+z_index = 128
+script = ExtResource("4_ylgui")
+
+[node name="HC" type="CollisionShape2D" parent="HeartBoost" unique_id=1246825960]
+position = Vector2(599, -254.5)
+shape = SubResource("RectangleShape2D_dbw5h")
+debug_color = Color(0.64358324, 0.5235042, 0, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="HeartBoost" unique_id=1974788901]
+position = Vector2(594, -255)
+scale = Vector2(0.70399994, 0.7)
+texture = ExtResource("5_kdihl")
+
+[node name="Sprite2D2" type="Sprite2D" parent="HeartBoost" unique_id=273033249]
+visible = false
+position = Vector2(456, -477)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("5_kdihl")
+
+[node name="Label" type="Label" parent="HeartBoost" unique_id=868471505]
+offset_left = 496.0
+offset_top = -270.0
+offset_right = 692.0
+offset_bottom = -164.0
+theme_override_font_sizes/font_size = 24
+text = "Gives you an extra
+heart, but not an
+extra heal"
+
+[node name="Label2" type="Label" parent="HeartBoost" unique_id=1405902278]
+offset_left = 539.0
+offset_top = -336.0
+offset_right = 735.0
+offset_bottom = -230.0
+theme_override_font_sizes/font_size = 36
+text = "health+"
+
+[node name="ConGRATulation" type="Label" parent="." unique_id=263391898]
+visible = false
+z_index = 128
+layout_mode = 0
+offset_left = 200.0
+offset_top = 100.0
+offset_right = 1062.0
+offset_bottom = 646.0
+offset_transform_scale = Vector2(30, 30)
+theme_override_font_sizes/font_size = 1
+text = "6AM"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Wave_Count" type="Label" parent="." unique_id=1125274608]
+visible = false
+z_index = 128
+layout_mode = 0
+offset_left = -8.0
+offset_top = -4.0
+offset_right = 1167.0
+offset_bottom = 652.0
+theme_override_font_sizes/font_size = 1
+text = "Wave __"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2146274373]
+root_node = NodePath("../ConGRATulation")
+libraries/ = SubResource("AnimationLibrary_eoxot")
+
+[node name="SpeedBoost" type="Area2D" parent="." unique_id=295903911]
+z_index = 128
+script = ExtResource("2_viwvc")
+
+[node name="Label3" type="Label" parent="SpeedBoost" unique_id=15861180]
+z_index = 1
+offset_left = 150.0
+offset_top = 832.0
+offset_right = 346.0
+offset_bottom = 938.0
+theme_override_font_sizes/font_size = 36
+text = "speed+"
+
+[node name="Sprite2D" type="Sprite2D" parent="SpeedBoost" unique_id=1710962095]
+position = Vector2(206, 912)
+scale = Vector2(0.74, 0.7)
+texture = ExtResource("3_73qqx")
+
+[node name="Sprite2D2" type="Sprite2D" parent="SpeedBoost" unique_id=293357624]
+visible = false
+position = Vector2(81.00001, 688)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("3_73qqx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SpeedBoost" unique_id=1420293713]
+position = Vector2(210.25, 913)
+shape = SubResource("RectangleShape2D_fh1wm")
+debug_color = Color(0.66788495, 0.51088196, 0, 0.41960785)
+
+[node name="Label" type="Label" parent="SpeedBoost" unique_id=1693611543]
+offset_left = 106.0
+offset_top = 898.0
+offset_right = 302.0
+offset_bottom = 1004.0
+theme_override_font_sizes/font_size = 24
+text = "vroom vroom
+like the cars movie
+
+you become fast"
+
+[node name="BushBoost" type="Area2D" parent="." unique_id=104110387]
+z_index = 128
+script = ExtResource("5_73qqx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BushBoost" unique_id=2020154664]
+position = Vector2(978, 897)
+shape = SubResource("RectangleShape2D_j8iw7")
+debug_color = Color(0.6367498, 0.5268856, 0, 0.41960785)
+
+[node name="Sprite2D" type="Sprite2D" parent="BushBoost" unique_id=909972664]
+position = Vector2(973, 891.5)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("7_dpa08")
+
+[node name="Sprite2D2" type="Sprite2D" parent="BushBoost" unique_id=1322183792]
+visible = false
+position = Vector2(836.99994, 678.00006)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("7_dpa08")
+
+[node name="Label" type="Label" parent="BushBoost" unique_id=1788430270]
+offset_left = 869.0
+offset_top = 897.0
+offset_right = 1065.0
+offset_bottom = 1003.0
+theme_override_font_sizes/font_size = 24
+text = "burn a towers vine
+to unlock more
+heals"
+
+[node name="Label3" type="Label" parent="BushBoost" unique_id=878853162]
+z_index = 1
+offset_left = 922.0
+offset_top = 808.0
+offset_right = 1118.0
+offset_bottom = 914.0
+theme_override_font_sizes/font_size = 36
+text = "regen+"
+
+[node name="Upgrade" type="AudioStreamPlayer" parent="." unique_id=2028278732]
+stream = ExtResource("8_kdihl")
+volume_db = -5.09
+parameters/looping = true
+
+[connection signal="mouse_entered" from="HeartBoost" to="HeartBoost" method="_on_mouse_entered"]
+[connection signal="mouse_entered" from="HeartBoost" to="BushBoost" method="_on_heart_boost_mouse_entered"]
+[connection signal="mouse_exited" from="HeartBoost" to="HeartBoost" method="_on_mouse_exited"]
+[connection signal="mouse_exited" from="HeartBoost" to="BushBoost" method="_on_heart_boost_mouse_exited"]

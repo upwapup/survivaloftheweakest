@@ -1,0 +1,561 @@
+[gd_scene format=3 uid="uid://bc7gebsreaf5g"]
+
+[ext_resource type="Script" uid="uid://bykspokc2ft5k" path="res://pillar_1.gd" id="1_k4741"]
+[ext_resource type="Texture2D" uid="uid://d202dxf8xhnjd" path="res://SmallPillar.png" id="3_hhcj3"]
+[ext_resource type="Texture2D" uid="uid://bp0ot5nn2orx8" path="res://images.jpg" id="4_be36s"]
+[ext_resource type="Texture2D" uid="uid://di0m2msa8mpuq" path="res://Des.png" id="4_d0n52"]
+[ext_resource type="Script" uid="uid://c00jclx0xd60v" path="res://pillar_2.gd" id="5_d0n52"]
+[ext_resource type="Texture2D" uid="uid://u05ijf05fc8v" path="res://Hearrrt.png" id="5_pylr1"]
+[ext_resource type="Script" uid="uid://das2dff1mt3hy" path="res://pillar_3.gd" id="6_pylr1"]
+[ext_resource type="Script" uid="uid://drddswqo48tm7" path="res://pillar_4.gd" id="7_qp8re"]
+[ext_resource type="Script" uid="uid://dql8tuu68w6bl" path="res://pillar_5.gd" id="8_cnvk1"]
+[ext_resource type="Script" uid="uid://c8by51apcm2oq" path="res://pillar_6.gd" id="9_tmkiu"]
+[ext_resource type="Script" uid="uid://bok8c05sb3655" path="res://pillar_7.gd" id="10_2108e"]
+[ext_resource type="Script" uid="uid://bfp1vg2j07obc" path="res://pillar_8.gd" id="11_2lwt7"]
+[ext_resource type="Script" uid="uid://ogjydip5grp5" path="res://pillar_9.gd" id="12_o7a0x"]
+[ext_resource type="Script" uid="uid://jq14p2vwvorv" path="res://pillar_10.gd" id="13_kgor7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6xjf5"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(1000, 1000, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tdaic"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(0, 1000, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x34mn"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(3000, 0, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8qavc"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(2000, 0, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lqm40"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(1000, 0, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rntxv"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(0, 0, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ah5k"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(0, 0, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lqabv"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(1000, 0, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rdm6w"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(2000, 0, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_r038f"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(3000, 0, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_conj0"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(0, 1000, 1000, 1000)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cdstv"]
+atlas = ExtResource("5_pylr1")
+region = Rect2(1000, 1000, 1000, 1000)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_j8iw7"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6xjf5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tdaic")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x34mn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8qavc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lqm40")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rntxv")
+}],
+"loop": 0,
+"name": &"Despawn",
+"speed": 13.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ah5k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lqabv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rdm6w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_r038f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_conj0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cdstv")
+}],
+"loop": 0,
+"name": &"Spawn",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8iw7"]
+size = Vector2(252, 383)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rknnp"]
+size = Vector2(159, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pylr1"]
+size = Vector2(252, 383)
+
+[node name="Node2D" type="Node2D" unique_id=1353831070]
+
+[node name="Pillar1" type="Area2D" parent="." unique_id=598765938]
+script = ExtResource("1_k4741")
+
+[node name="cdtimer" type="Timer" parent="Pillar1" unique_id=1103685218]
+wait_time = 180.0
+one_shot = true
+
+[node name="Sprite2D2" type="Sprite2D" parent="Pillar1" unique_id=2068360873]
+visible = false
+position = Vector2(853, 382)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Pillar1" unique_id=1911644555]
+visible = false
+position = Vector2(768, 243)
+scale = Vector2(2, 2)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Pillar1" unique_id=1630750538]
+visible = false
+position = Vector2(847.5, 379.5)
+scale = Vector2(0.8040001, 1.3160001)
+texture = ExtResource("4_be36s")
+
+[node name="Sprite2D" type="Sprite2D" parent="Pillar1" unique_id=1759939098]
+position = Vector2(731, 194)
+texture = ExtResource("4_d0n52")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pillar1" unique_id=1979597916]
+position = Vector2(726, 194)
+sprite_frames = SubResource("SpriteFrames_j8iw7")
+animation = &"Spawn"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar1" unique_id=2072784851]
+position = Vector2(849, 408.5)
+shape = SubResource("RectangleShape2D_j8iw7")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Pillar1" unique_id=501863814]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar1/StaticBody2D" unique_id=152828582]
+position = Vector2(850.5, 515)
+shape = SubResource("RectangleShape2D_rknnp")
+
+[node name="Pillar2" type="Area2D" parent="." unique_id=1302059737]
+script = ExtResource("5_d0n52")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Pillar2" unique_id=1307614630]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar2/StaticBody2D" unique_id=386805979]
+position = Vector2(850.5, 521)
+shape = SubResource("RectangleShape2D_rknnp")
+
+[node name="cdtimer" type="Timer" parent="Pillar2" unique_id=1548521602]
+wait_time = 180.0
+one_shot = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pillar2" unique_id=1717903154]
+position = Vector2(726, 197)
+sprite_frames = SubResource("SpriteFrames_j8iw7")
+animation = &"Spawn"
+
+[node name="Sprite2D3" type="Sprite2D" parent="Pillar2" unique_id=1439987462]
+visible = false
+position = Vector2(847.5, 379.5)
+scale = Vector2(0.8040001, 1.3160001)
+texture = ExtResource("4_be36s")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Pillar2" unique_id=1367636198]
+visible = false
+position = Vector2(768, 243)
+scale = Vector2(2, 2)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Pillar2" unique_id=1274002346]
+visible = false
+position = Vector2(853, 382)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D" type="Sprite2D" parent="Pillar2" unique_id=29056819]
+visible = false
+position = Vector2(731, 196)
+texture = ExtResource("4_d0n52")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar2" unique_id=1387397086]
+position = Vector2(849, 408.5)
+shape = SubResource("RectangleShape2D_pylr1")
+
+[node name="Pillar3" type="Area2D" parent="." unique_id=179724196]
+script = ExtResource("6_pylr1")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Pillar3" unique_id=1958982711]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar3/StaticBody2D" unique_id=757363892]
+position = Vector2(850.5, 521)
+shape = SubResource("RectangleShape2D_rknnp")
+
+[node name="cdtimer" type="Timer" parent="Pillar3" unique_id=975187811]
+wait_time = 180.0
+one_shot = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pillar3" unique_id=704715877]
+position = Vector2(726, 195)
+sprite_frames = SubResource("SpriteFrames_j8iw7")
+animation = &"Spawn"
+
+[node name="Sprite2D3" type="Sprite2D" parent="Pillar3" unique_id=1810943838]
+visible = false
+position = Vector2(847.5, 379.5)
+scale = Vector2(0.8040001, 1.3160001)
+texture = ExtResource("4_be36s")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Pillar3" unique_id=921073469]
+visible = false
+position = Vector2(768, 243)
+scale = Vector2(2, 2)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D" type="Sprite2D" parent="Pillar3" unique_id=1821105296]
+position = Vector2(728, 196)
+texture = ExtResource("4_d0n52")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Pillar3" unique_id=928448658]
+visible = false
+position = Vector2(853, 382)
+texture = ExtResource("3_hhcj3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar3" unique_id=1323420669]
+position = Vector2(849, 408.5)
+shape = SubResource("RectangleShape2D_pylr1")
+
+[node name="Pillar4" type="Area2D" parent="." unique_id=807648455]
+script = ExtResource("7_qp8re")
+
+[node name="cdtimer" type="Timer" parent="Pillar4" unique_id=437864280]
+wait_time = 180.0
+one_shot = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pillar4" unique_id=449056895]
+position = Vector2(726, 195)
+sprite_frames = SubResource("SpriteFrames_j8iw7")
+animation = &"Spawn"
+
+[node name="Sprite2D4" type="Sprite2D" parent="Pillar4" unique_id=1600371668]
+visible = false
+position = Vector2(768, 243)
+scale = Vector2(2, 2)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Pillar4" unique_id=176416577]
+visible = false
+position = Vector2(847.5, 379.5)
+scale = Vector2(0.8040001, 1.3160001)
+texture = ExtResource("4_be36s")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Pillar4" unique_id=585733930]
+visible = false
+position = Vector2(853, 382)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D" type="Sprite2D" parent="Pillar4" unique_id=653633235]
+position = Vector2(733, 195)
+texture = ExtResource("4_d0n52")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar4" unique_id=568338404]
+position = Vector2(849, 408.5)
+shape = SubResource("RectangleShape2D_pylr1")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Pillar4" unique_id=534740789]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar4/StaticBody2D" unique_id=563357342]
+position = Vector2(850.5, 521)
+shape = SubResource("RectangleShape2D_rknnp")
+
+[node name="Pillar5" type="Area2D" parent="." unique_id=263325354]
+script = ExtResource("8_cnvk1")
+
+[node name="cdtimer" type="Timer" parent="Pillar5" unique_id=1644053317]
+wait_time = 180.0
+one_shot = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pillar5" unique_id=2045668457]
+position = Vector2(726, 195)
+sprite_frames = SubResource("SpriteFrames_j8iw7")
+animation = &"Spawn"
+
+[node name="Sprite2D3" type="Sprite2D" parent="Pillar5" unique_id=76976740]
+visible = false
+position = Vector2(847.5, 379.5)
+scale = Vector2(0.8040001, 1.3160001)
+texture = ExtResource("4_be36s")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Pillar5" unique_id=303498357]
+visible = false
+position = Vector2(768, 243)
+scale = Vector2(2, 2)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Pillar5" unique_id=1292163819]
+visible = false
+position = Vector2(853, 382)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D" type="Sprite2D" parent="Pillar5" unique_id=632759242]
+position = Vector2(727, 196)
+texture = ExtResource("4_d0n52")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Pillar5" unique_id=635419739]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar5/StaticBody2D" unique_id=486799860]
+position = Vector2(850.5, 521)
+shape = SubResource("RectangleShape2D_rknnp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar5" unique_id=562498773]
+position = Vector2(849, 408.5)
+shape = SubResource("RectangleShape2D_pylr1")
+
+[node name="Pillar6" type="Area2D" parent="." unique_id=711668107]
+script = ExtResource("9_tmkiu")
+
+[node name="cdtimer" type="Timer" parent="Pillar6" unique_id=1067123317]
+wait_time = 180.0
+one_shot = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pillar6" unique_id=1806020360]
+position = Vector2(726, 195)
+sprite_frames = SubResource("SpriteFrames_j8iw7")
+animation = &"Spawn"
+
+[node name="Sprite2D4" type="Sprite2D" parent="Pillar6" unique_id=10491621]
+visible = false
+position = Vector2(768, 243)
+scale = Vector2(2, 2)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Pillar6" unique_id=1966799593]
+visible = false
+position = Vector2(847.5, 379.5)
+scale = Vector2(0.8040001, 1.3160001)
+texture = ExtResource("4_be36s")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Pillar6" unique_id=931437795]
+visible = false
+position = Vector2(853, 382)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D" type="Sprite2D" parent="Pillar6" unique_id=452030878]
+position = Vector2(731, 196)
+texture = ExtResource("4_d0n52")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Pillar6" unique_id=950748183]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar6/StaticBody2D" unique_id=100916914]
+position = Vector2(850.5, 521)
+shape = SubResource("RectangleShape2D_rknnp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar6" unique_id=1085226360]
+position = Vector2(849, 408.5)
+shape = SubResource("RectangleShape2D_pylr1")
+
+[node name="Pillar7" type="Area2D" parent="." unique_id=514357692]
+script = ExtResource("10_2108e")
+
+[node name="cdtimer" type="Timer" parent="Pillar7" unique_id=1348760676]
+wait_time = 180.0
+one_shot = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pillar7" unique_id=1100145637]
+position = Vector2(726, 195)
+sprite_frames = SubResource("SpriteFrames_j8iw7")
+animation = &"Spawn"
+
+[node name="Sprite2D4" type="Sprite2D" parent="Pillar7" unique_id=410828396]
+visible = false
+position = Vector2(768, 243)
+scale = Vector2(2, 2)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Pillar7" unique_id=873306137]
+visible = false
+position = Vector2(847.5, 379.5)
+scale = Vector2(0.8040001, 1.3160001)
+texture = ExtResource("4_be36s")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Pillar7" unique_id=750194052]
+visible = false
+position = Vector2(853, 382)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D" type="Sprite2D" parent="Pillar7" unique_id=1862207638]
+position = Vector2(729, 198)
+texture = ExtResource("4_d0n52")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Pillar7" unique_id=1233568502]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar7/StaticBody2D" unique_id=1389511498]
+position = Vector2(850.5, 521)
+shape = SubResource("RectangleShape2D_rknnp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar7" unique_id=1783170142]
+position = Vector2(849, 408.5)
+shape = SubResource("RectangleShape2D_pylr1")
+
+[node name="Pillar8" type="Area2D" parent="." unique_id=1661529154]
+script = ExtResource("11_2lwt7")
+
+[node name="cdtimer" type="Timer" parent="Pillar8" unique_id=1240163194]
+wait_time = 180.0
+one_shot = true
+
+[node name="Sprite2D4" type="Sprite2D" parent="Pillar8" unique_id=1065103205]
+visible = false
+position = Vector2(768, 243)
+scale = Vector2(2, 2)
+texture = ExtResource("3_hhcj3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pillar8" unique_id=531577610]
+position = Vector2(726, 195)
+sprite_frames = SubResource("SpriteFrames_j8iw7")
+animation = &"Spawn"
+
+[node name="Sprite2D3" type="Sprite2D" parent="Pillar8" unique_id=285258015]
+visible = false
+position = Vector2(847.5, 379.5)
+scale = Vector2(0.8040001, 1.3160001)
+texture = ExtResource("4_be36s")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Pillar8" unique_id=786527012]
+visible = false
+position = Vector2(853, 382)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D" type="Sprite2D" parent="Pillar8" unique_id=863879141]
+position = Vector2(731, 196)
+texture = ExtResource("4_d0n52")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Pillar8" unique_id=1776572779]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar8/StaticBody2D" unique_id=1611832846]
+position = Vector2(850.5, 521)
+shape = SubResource("RectangleShape2D_rknnp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar8" unique_id=607657027]
+position = Vector2(849, 408.5)
+shape = SubResource("RectangleShape2D_pylr1")
+
+[node name="Pillar9" type="Area2D" parent="." unique_id=792567023]
+script = ExtResource("12_o7a0x")
+
+[node name="cdtimer" type="Timer" parent="Pillar9" unique_id=863801130]
+wait_time = 180.0
+one_shot = true
+
+[node name="Sprite2D" type="Sprite2D" parent="Pillar9" unique_id=726060839]
+position = Vector2(725, 193)
+texture = ExtResource("4_d0n52")
+
+[node name="Sprite2D2" type="Sprite2D" parent="Pillar9" unique_id=341335394]
+visible = false
+position = Vector2(847, 380)
+texture = ExtResource("3_hhcj3")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pillar9" unique_id=1438019131]
+position = Vector2(726, 195)
+sprite_frames = SubResource("SpriteFrames_j8iw7")
+animation = &"Spawn"
+
+[node name="Sprite2D3" type="Sprite2D" parent="Pillar9" unique_id=235820324]
+visible = false
+position = Vector2(847.5, 379.5)
+scale = Vector2(0.8040001, 1.3160001)
+texture = ExtResource("4_be36s")
+
+[node name="Sprite2D4" type="Sprite2D" parent="Pillar9" unique_id=666256335]
+visible = false
+position = Vector2(768, 243)
+scale = Vector2(2, 2)
+texture = ExtResource("3_hhcj3")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Pillar9" unique_id=1125254721]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar9/StaticBody2D" unique_id=1435735134]
+position = Vector2(850.5, 521)
+shape = SubResource("RectangleShape2D_rknnp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar9" unique_id=170550094]
+position = Vector2(849, 408.5)
+shape = SubResource("RectangleShape2D_pylr1")
+
+[node name="Pillar10" type="Area2D" parent="." unique_id=1409147538]
+script = ExtResource("13_kgor7")
+
+[node name="cdtimer" type="Timer" parent="Pillar10" unique_id=744292790]
+wait_time = 180.0
+one_shot = true
+
+[node name="Sprite2D2" type="Sprite2D" parent="Pillar10" unique_id=815021003]
+visible = false
+position = Vector2(853, 382)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D" type="Sprite2D" parent="Pillar10" unique_id=1507352634]
+position = Vector2(726, 194)
+texture = ExtResource("4_d0n52")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pillar10" unique_id=1452387293]
+position = Vector2(726, 195)
+sprite_frames = SubResource("SpriteFrames_j8iw7")
+animation = &"Spawn"
+
+[node name="Sprite2D4" type="Sprite2D" parent="Pillar10" unique_id=1068340310]
+visible = false
+position = Vector2(768, 243)
+scale = Vector2(2, 2)
+texture = ExtResource("3_hhcj3")
+
+[node name="Sprite2D3" type="Sprite2D" parent="Pillar10" unique_id=542983638]
+visible = false
+position = Vector2(847.5, 379.5)
+scale = Vector2(0.8040001, 1.3160001)
+texture = ExtResource("4_be36s")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Pillar10" unique_id=187246418]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar10/StaticBody2D" unique_id=1054029261]
+position = Vector2(853, 512)
+shape = SubResource("RectangleShape2D_rknnp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pillar10" unique_id=2132028043]
+position = Vector2(849, 408.5)
+shape = SubResource("RectangleShape2D_pylr1")
+
+[connection signal="body_entered" from="Pillar1" to="Pillar1" method="_on_body_entered"]
+[connection signal="body_exited" from="Pillar1" to="Pillar1" method="_on_body_exited"]
+[connection signal="timeout" from="Pillar1/cdtimer" to="Pillar1" method="_on_c_dtimer_timeout"]
+[connection signal="timeout" from="Pillar1/cdtimer" to="Pillar1" method="_on_cdtimer_timeout"]
+[connection signal="timeout" from="Pillar1/cdtimer" to="Pillar1" method="_on_timer_timeout"]

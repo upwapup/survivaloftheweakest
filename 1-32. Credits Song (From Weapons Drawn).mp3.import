@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dpc5ekf5ort22"
+path="res://.godot/imported/1-32. Credits Song (From Weapons Drawn).mp3-0357f713df6dbbc49f45fd3c5c809692.mp3str"
+
+[deps]
+
+source_file="res://1-32. Credits Song (From Weapons Drawn).mp3"
+dest_files=["res://.godot/imported/1-32. Credits Song (From Weapons Drawn).mp3-0357f713df6dbbc49f45fd3c5c809692.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

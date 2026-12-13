@@ -1,0 +1,110 @@
+[gd_scene format=3 uid="uid://csxg0cgckjxqn"]
+
+[ext_resource type="Texture2D" uid="uid://bhi8hmkakmhhb" path="res://Heartdead(likechudinalttimeline).png" id="1_7p8dj"]
+[ext_resource type="Texture2D" uid="uid://nnxhp3eumaqn" path="res://Heart1.png" id="2_pembh"]
+
+[node name="Control" type="Control" unique_id=669463012]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="health_outline" type="CanvasLayer" parent="." unique_id=436595499]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="health_outline" unique_id=576583211]
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 117.0
+offset_bottom = 103.0
+scale = Vector2(0.5, 0.5)
+
+[node name="TextureRect" type="TextureRect" parent="health_outline/HBoxContainer" unique_id=1312214868]
+layout_mode = 2
+texture = ExtResource("1_7p8dj")
+
+[node name="TextureRect2" type="TextureRect" parent="health_outline/HBoxContainer" unique_id=1567641722]
+layout_mode = 2
+texture = ExtResource("1_7p8dj")
+
+[node name="TextureRect3" type="TextureRect" parent="health_outline/HBoxContainer" unique_id=484747568]
+layout_mode = 2
+texture = ExtResource("1_7p8dj")
+
+[node name="TextureRect4" type="TextureRect" parent="health_outline/HBoxContainer" unique_id=1970186422]
+layout_mode = 2
+texture = ExtResource("1_7p8dj")
+
+[node name="TextureRect5" type="TextureRect" parent="health_outline/HBoxContainer" unique_id=1849930346]
+layout_mode = 2
+texture = ExtResource("1_7p8dj")
+
+[node name="TextureRect6" type="TextureRect" parent="health_outline/HBoxContainer" unique_id=1246367535]
+layout_mode = 2
+texture = ExtResource("1_7p8dj")
+
+[node name="TextureRect7" type="TextureRect" parent="health_outline/HBoxContainer" unique_id=623176492]
+layout_mode = 2
+texture = ExtResource("1_7p8dj")
+
+[node name="TextureRect8" type="TextureRect" parent="health_outline/HBoxContainer" unique_id=1711603107]
+layout_mode = 2
+texture = ExtResource("1_7p8dj")
+
+[node name="TextureRect9" type="TextureRect" parent="health_outline/HBoxContainer" unique_id=36914061]
+layout_mode = 2
+texture = ExtResource("1_7p8dj")
+
+[node name="TextureRect10" type="TextureRect" parent="health_outline/HBoxContainer" unique_id=890362001]
+layout_mode = 2
+texture = ExtResource("1_7p8dj")
+
+[node name="health_bar2" type="CanvasLayer" parent="." unique_id=1777620004]
+
+[node name="HBoxContainer" type="HBoxContainer" parent="health_bar2" unique_id=300795016]
+offset_left = 2.0
+offset_top = 3.0
+offset_right = 180.0
+offset_bottom = 103.0
+scale = Vector2(0.5, 0.5)
+
+[node name="TextureRect" type="TextureRect" parent="health_bar2/HBoxContainer" unique_id=617575094]
+layout_mode = 2
+texture = ExtResource("2_pembh")
+
+[node name="TextureRect2" type="TextureRect" parent="health_bar2/HBoxContainer" unique_id=1992575077]
+layout_mode = 2
+texture = ExtResource("2_pembh")
+
+[node name="TextureRect3" type="TextureRect" parent="health_bar2/HBoxContainer" unique_id=261503502]
+layout_mode = 2
+texture = ExtResource("2_pembh")
+
+[node name="TextureRect4" type="TextureRect" parent="health_bar2/HBoxContainer" unique_id=1664400899]
+layout_mode = 2
+texture = ExtResource("2_pembh")
+
+[node name="TextureRect5" type="TextureRect" parent="health_bar2/HBoxContainer" unique_id=1016053259]
+layout_mode = 2
+texture = ExtResource("2_pembh")
+
+[node name="TextureRect6" type="TextureRect" parent="health_bar2/HBoxContainer" unique_id=165181729]
+layout_mode = 2
+texture = ExtResource("2_pembh")
+
+[node name="TextureRect7" type="TextureRect" parent="health_bar2/HBoxContainer" unique_id=1853037619]
+layout_mode = 2
+texture = ExtResource("2_pembh")
+
+[node name="TextureRect8" type="TextureRect" parent="health_bar2/HBoxContainer" unique_id=1060329538]
+layout_mode = 2
+texture = ExtResource("2_pembh")
+
+[node name="TextureRect9" type="TextureRect" parent="health_bar2/HBoxContainer" unique_id=211101983]
+layout_mode = 2
+texture = ExtResource("2_pembh")
+
+[node name="TextureRect10" type="TextureRect" parent="health_bar2/HBoxContainer" unique_id=891594686]
+layout_mode = 2
+texture = ExtResource("2_pembh")

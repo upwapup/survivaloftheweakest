@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://bog4dekeuhwe5"]
+
+[ext_resource type="Texture2D" uid="uid://b5abvvlwupehh" path="res://icon.svg" id="1_jl26d"]
+
+[node name="Tutorial" type="Node2D" unique_id=603444978]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1969236233]
+texture = ExtResource("1_jl26d")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1961869390]
+z_index = 1
+position = Vector2(429, 306)
+texture = ExtResource("1_jl26d")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=367084849]
+z_index = 1
+position = Vector2(619, 296)
+texture = ExtResource("1_jl26d")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=429859889]
+offset_right = 1180.0
+offset_bottom = 688.0
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1303425252]
+offset_right = 1179.0
+offset_bottom = 692.0
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=1372405361]
+offset_right = 1180.0
+offset_bottom = 688.0

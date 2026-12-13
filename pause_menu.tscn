@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://c400cnjxk8oj8"]
+
+[ext_resource type="Script" uid="uid://da7u3xqq6i317" path="res://mm.gd" id="1_nwcfo"]
+[ext_resource type="Texture2D" uid="uid://qxlpsjamwike" path="res://Button.png" id="2_nwcfo"]
+[ext_resource type="Script" uid="uid://bnftwekdxbhl3" path="res://res.gd" id="3_05uyy"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j8iw7"]
+size = Vector2(371, 81)
+
+[node name="PauseMenu" type="CanvasLayer" unique_id=1477622867]
+process_mode = 3
+process_priority = 2
+layer = 2
+
+[node name="Resume" type="Area2D" parent="." unique_id=776651680]
+process_mode = 3
+process_priority = 3
+position = Vector2(247, -103)
+priority = 3
+script = ExtResource("1_nwcfo")
+
+[node name="Dade" type="ColorRect" parent="Resume" unique_id=1984272701]
+visible = false
+offset_left = -423.0
+offset_top = 69.0
+offset_right = 924.0
+offset_bottom = 841.0
+color = Color(0, 0, 0, 0.6745098)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Resume" unique_id=1233294825]
+visible = false
+position = Vector2(470, 333)
+scale = Vector2(2, 2)
+texture = ExtResource("2_nwcfo")
+
+[node name="Sprite2D" type="Sprite2D" parent="Resume" unique_id=1157765965]
+visible = false
+position = Vector2(658, 372)
+texture = ExtResource("2_nwcfo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Resume" unique_id=877035960]
+process_mode = 3
+process_priority = 2
+position = Vector2(663.5, 370.5)
+shape = SubResource("RectangleShape2D_j8iw7")
+
+[node name="Label" type="Label" parent="Resume" unique_id=1321446428]
+visible = false
+z_index = 1
+offset_left = -148.0
+offset_top = 344.0
+offset_right = 156.0
+offset_bottom = 418.0
+theme_override_font_sizes/font_size = 48
+text = "Back 2 menu"
+
+[node name="Res" type="Area2D" parent="." unique_id=1007626783]
+position = Vector2(-71, -34)
+script = ExtResource("3_05uyy")
+
+[node name="Label" type="Label" parent="Res" unique_id=1996575050]
+visible = false
+z_index = 1
+offset_left = 905.0
+offset_top = 276.0
+offset_right = 1209.0
+offset_bottom = 350.0
+theme_override_font_sizes/font_size = 48
+text = "Resume"
+
+[node name="Sprite2D2" type="Sprite2D" parent="Res" unique_id=2006929378]
+visible = false
+position = Vector2(100, 270)
+scale = Vector2(2, 2)
+texture = ExtResource("2_nwcfo")
+
+[node name="Sprite2D" type="Sprite2D" parent="Res" unique_id=1884919872]
+visible = false
+position = Vector2(288, 303)
+texture = ExtResource("2_nwcfo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Res" unique_id=744427539]
+position = Vector2(293, 302)
+shape = SubResource("RectangleShape2D_j8iw7")
+
+[connection signal="mouse_entered" from="Resume" to="Resume" method="_on_mouse_entered"]
+[connection signal="mouse_exited" from="Resume" to="Resume" method="_on_mouse_exited"]
+[connection signal="mouse_entered" from="Res" to="Res" method="_on_mouse_entered"]

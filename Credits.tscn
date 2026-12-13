@@ -1,0 +1,136 @@
+[gd_scene format=3 uid="uid://bwnt5mwchpjbr"]
+
+[ext_resource type="Script" uid="uid://4c7l2cxnysxv" path="res://credits.gd" id="1_ynf4x"]
+[ext_resource type="AudioStream" uid="uid://dv834uamx5h2p" path="res://UNDERTALE 76 Bergentrückung.mp3" id="2_4qwwl"]
+
+[sub_resource type="Animation" id="Animation_4qwwl"]
+resource_name = "CreditsRoll"
+length = 15.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 15),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(2146, -800), Vector2(2146, 8567)]
+}
+
+[sub_resource type="Animation" id="Animation_obosj"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Camera2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(2146, 493)]
+}
+
+[sub_resource type="Animation" id="Animation_ynf4x"]
+resource_name = "fade_in"
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_k2yj5"]
+_data = {
+&"CreditsRoll": SubResource("Animation_4qwwl"),
+&"RESET": SubResource("Animation_obosj"),
+&"fade_in": SubResource("Animation_ynf4x")
+}
+
+[node name="Credit" type="ColorRect" unique_id=1045402603]
+offset_left = -1741.0
+offset_top = -356.0
+offset_right = 2505.0
+offset_bottom = 9529.0
+color = Color(0, 0, 0, 1)
+script = ExtResource("1_ynf4x")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1972788592]
+libraries/ = SubResource("AnimationLibrary_k2yj5")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=303110898]
+position = Vector2(2146, 493)
+zoom = Vector2(0.7, 0.7)
+
+[node name="Label" type="Label" parent="." unique_id=1551912097]
+z_index = 1
+layout_mode = 0
+offset_left = 1769.0
+offset_top = 945.0
+offset_right = 4233.0
+offset_bottom = 5167.0
+theme_override_font_sizes/font_size = 150
+text = "programing by
+pupwala
+
+
+
+all art by
+nova19
+
+
+
+audio by
+deltarune
+undertale
+Pixabit
+phighting
+
+
+font by
+1001 fonts
+
+
+special thanks
+yo mama
+Kaninchenkaktus
+koya
+beret
+lgamer9
+rosybee122
+Y3byApollo
+my dog (lowk my hero)
+
+"
+
+[node name="Label2" type="Label" parent="." unique_id=1448281659]
+z_index = 1
+layout_mode = 0
+offset_left = 1453.0
+offset_top = 483.0
+offset_right = 3917.0
+offset_bottom = 1518.0
+theme_override_font_sizes/font_size = 150
+text = "this won't be long dw
+"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1808372690]
+z_index = -3
+layout_mode = 0
+offset_left = 89.0
+offset_top = -1380.0
+offset_right = 4339.0
+offset_bottom = 136.0
+color = Color(0, 0, 0, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=533323932]
+visible = false
+z_index = 2
+layout_mode = 0
+offset_left = 89.0
+offset_top = -1380.0
+offset_right = 4339.0
+offset_bottom = 5841.0
+color = Color(0, 0, 0, 1)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=165368804]
+stream = ExtResource("2_4qwwl")
+autoplay = true
+parameters/looping = true
